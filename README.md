@@ -6,32 +6,32 @@ JAVA FULL-STACK DEVELOPER | GENERATIVE AI ENTHUSIAST
 <a href="https://www.linkedin.com/in/naveen-paidi-691524322"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" /></a>
 <a href="mailto:naveen07paidi@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
-</div>---
+</div>
 
 👨‍💻 About Me
 
-public class Naveen {
+    public class Naveen {
 
-    String name = "Paidi Naveen";
-    String role = "Java Full-Stack Developer";
-    String education = "B.Tech Information Technology";
-    String graduation = "2027";
+        String name = "Paidi Naveen";
+        String role = "Java Full-Stack Developer";
+        String education = "B.Tech Information Technology";
+        String graduation = "2027";
 
-    String[] interests = {
-        "Java Development",
-        "Spring Framework",
-        "Backend Engineering",
-        "Full-Stack Development",
-        "Generative AI",
-        "Data Structures & Algorithms"
-    };
+        String[] interests = {
+            "Java Development",
+            "Spring Framework",
+            "Backend Engineering",
+            "Full-Stack Development",
+            "Generative AI",
+            "Data Structures & Algorithms"
+        };
 
-    public void goal() {
-        System.out.println(
-            "Building scalable applications and solving real-world problems."
-        );
+        public void goal() {
+            System.out.println("
+                Building scalable applications and solving real-world problems."
+            );
+        }
     }
-}
 
 I am an aspiring Java Full-Stack Developer passionate about building practical applications, developing scalable backend systems, and exploring Generative AI. I enjoy solving challenging problems and continuously improving my software development skills.
 
@@ -109,7 +109,7 @@ I am an aspiring Java Full-Stack Developer passionate about building practical a
 <img src="https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazonaws&logoColor=white" />
 </td>
 </tr>
-</table>---
+</table>
 
 🚀 Featured Projects
 
@@ -156,7 +156,7 @@ Technologies
 
 </td>
 </tr>
-</table>---
+</table>
 
 💼 Experience
 
@@ -184,7 +184,7 @@ Infosys Springboard – Internship 6.0 | November 2025 – January 2026
 
 </td>
 </tr>
-</table>---
+</table>
 
 🎓 Education
 
@@ -194,7 +194,7 @@ Bachelor of Technology – Information Technology
 
 2023 – 2027
 
-<img src="https://img.shields.io/badge/CGPA-8.40%2F10-16A34A?style=for-the-badge&labelColor=161B22" /></div>---
+<img src="https://img.shields.io/badge/CGPA-8.40%2F10-16A34A?style=for-the-badge&labelColor=161B22" /></div>
 
 🏆 Achievements
 
@@ -230,7 +230,7 @@ Data Structures & Algorithms
 
 </td>
 </tr>
-</table>---
+</table>
 
 📜 Certifications
 
@@ -258,7 +258,7 @@ NPTEL
 
 </td>
 </tr>
-</table>---
+</table>
 
 💻 Coding Profiles
 
@@ -270,7 +270,7 @@ NPTEL
 </a>
 <a href="https://www.geeksforgeeks.org/profile/naveen08u29">
 <img src="https://img.shields.io/badge/GeeksforGeeks-Profile-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" />
-</a></div>---
+</a></div>
 
 📊 GitHub Statistics
 
@@ -281,7 +281,7 @@ NPTEL
 </tr>
 </table><br/><img src="https://streak-stats.demolab.com?user=Naveen-paidi&theme=github-dark-blue&hide_border=true" width="80%" alt="GitHub Contribution Streak" /><br/><br/>
 
-<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Naveen-paidi&theme=github-compact&hide_border=true&area=true" width="100%" alt="GitHub Activity Graph" /></div>---
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Naveen-paidi&theme=github-compact&hide_border=true&area=true" width="100%" alt="GitHub Activity Graph" /></div>
 
 🤝 Connect With Me
 
