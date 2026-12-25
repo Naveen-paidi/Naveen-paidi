@@ -154,7 +154,7 @@ A full-stack application designed to streamline complaint registration, assignme
 
 ## 💼 Experience
 
-**ByteXL - Generative AI Intern**
+**🔹ByteXL - Generative AI Intern**
 
 **ByteXL | July 2026 – October 2026**
 
@@ -162,7 +162,7 @@ A full-stack application designed to streamline complaint registration, assignme
 - Practised prompt engineering and AI-powered use cases.
 - Learned practical applications of AI technologies.
 
-**Infosys Springboard - Full Stack Development Intern**
+**🔹Infosys Springboard - Full Stack Development Intern**
 
 **Infosys Springboard – Internship 6.0 | November 2025 – January 2026**
 
